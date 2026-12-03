@@ -398,3 +398,24 @@ h1, h2, h3, p { margin: 0; }
 .empty .thumb { margin: 0 auto 14px; width: 72px; height: 72px; border-radius: 24px; }
 .empty .thumb .ic { width: 34px; height: 34px; }
 .empty b { display: block; color: var(--ink); font-size: 17px; font-weight: 800; margin-bottom: 4px; }
+
+/* ---------- foto cup transparan (aset Canva) ---------- */
+.tile .ph, .item .ph, .pd-photo { background: var(--cream-2); background-image: radial-gradient(circle at 50% 58%, #fff 0, rgba(255,255,255,0) 62%); }
+.tile .ph img { object-fit: contain; padding: 12px 12px 8px; }
+.item .ph img { object-fit: contain; padding: 7px; }
+.pd-photo img { object-fit: contain; padding: calc(env(safe-area-inset-top, 0px) + 26px) 0 38px; }
+.cats img { object-fit: contain; background: #fff; padding: 6px; }
+.line img, .order .imgs img { object-fit: contain; background: var(--cream-2); padding: 4px; }
+.addon img { object-fit: contain; border-radius: 0; }
+.promo img.cup { width: auto; height: 158px; right: 6px; bottom: -26px; border: 0; border-radius: 0; object-fit: contain; transform: rotate(8deg); }
+.promo img.cup.c2 { right: 82px; height: 124px; bottom: -30px; transform: rotate(-8deg); }
+.sig { background: var(--red); }
+.sig .cap { font-size: 16px; line-height: 1.08; }
+.sig img { position: absolute; left: 50%; bottom: -12px; width: auto; height: 172px; transform: translateX(-50%); object-fit: contain; }
+.sig .price-ball { position: absolute; left: 10px; bottom: 10px; }
+.price-ball.sm { width: 44px; height: 44px; font-size: 18px; }
+.price-ball.sm small { font-size: 7px; padding: 2px 4px; right: -8px; }
+.splash .cups img { border: 0; border-radius: 0; object-fit: contain; }
+.splash .cups img:nth-child(1) { width: auto; height: 250px; margin-left: 0; transform: translateX(-50%); bottom: -34px; }
+.splash .cups img:nth-child(2) { width: auto; height: 190px; left: 4px; bottom: -40px; transform: rotate(-9deg); }
+.splash .cups img:nth-child(3) { width: auto; height: 190px; right: 4px; bottom: -40px; transform: rotate(9deg); }

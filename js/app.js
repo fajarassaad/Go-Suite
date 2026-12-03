@@ -51,34 +51,35 @@
 
     // ---------- data ----------
     var M = 'assets/menu/', A = 'assets/app/';
+    var G = { butter: 'linear-gradient(160deg,#963E15,#F4773E)', pista: 'linear-gradient(160deg,#4D6528,#A1AE1C 60%,#EDDB80)', almond: 'linear-gradient(160deg,#582515,#DD7900 62%,#DCB55E)', peach: 'radial-gradient(circle at 50% 62%,#BC3105,#693A2C)' };
     var CATS = [
-        { id: 'sig', name: 'Signature', img: A + 'butterscotch-latte.jpg' },
-        { id: 'susu', name: 'Kopi Susu', img: M + 'kopi-susu-creamy.jpg' },
-        { id: 'hitam', name: 'Kopi Hitam', img: M + 'kopi-hitam-arabika.jpg' },
-        { id: 'matcha', name: 'Matcha', img: M + 'matcha-creamy-latte.jpg' },
-        { id: 'non', name: 'Non-Kopi', img: A + 'choco-milky.jpg' }
+        { id: 'sig', name: 'Signature', img: A + 'cup-butterscotch-latte.webp' },
+        { id: 'susu', name: 'Kopi Susu', img: A + 'cup-kopi-susu-creamy.webp' },
+        { id: 'hitam', name: 'Americano', img: A + 'cup-americano-robusta.webp' },
+        { id: 'matcha', name: 'Matcha', img: A + 'cup-matcha-creamy-latte.webp' },
+        { id: 'non', name: 'Non-Kopi', img: A + 'cup-choco-milky.webp' }
     ];
     var P = [
-        { id: 'butterscotch-latte', c: 'sig', n: 'Butterscotch Latte', p: 25000, d: 'Espresso, susu, dan saus butterscotch yang legit.', img: A + 'butterscotch-latte.jpg' },
-        { id: 'pistachio-oat-latte', c: 'sig', n: 'Pistachio Oat Latte', p: 25000, d: 'Gurih pistachio dalam oat milk yang lembut.', img: A + 'pistachio-oat-latte.jpg' },
-        { id: 'roasted-almond-latte', c: 'sig', n: 'Roasted Almond Latte', p: 25000, d: 'Wangi almond panggang, creamy sampai habis.', img: A + 'roasted-almond-latte.jpg' },
-        { id: 'triple-peach-americano', c: 'sig', n: 'Triple Peach Americano', p: 25000, d: 'Americano segar dengan tiga lapis rasa peach.', img: A + 'triple-peach-americano.jpg' },
-        { id: 'kopi-susu-creamy', c: 'susu', n: 'Kopi Susu Creamy', p: 10000, d: 'Simpel. Creamy. Ngena.', img: M + 'kopi-susu-creamy.jpg', top: 2 },
-        { id: 'kopi-sahabat', c: 'susu', n: 'Kopi Sahabat', p: 12000, d: 'Sahabat sejati nggak harus mahal.', img: M + 'kopi-sahabat.jpg' },
-        { id: 'kopi-aren-premium', c: 'susu', n: 'Kopi Aren Premium', p: 12000, d: 'Kalem di awal, nendang di akhir.', img: M + 'kopi-aren-premium.jpg', top: 1 },
-        { id: 'kopi-pandan-creamy', c: 'susu', n: 'Kopi Pandan Creamy', p: 13000, d: 'Wangi nostalgia, rasa masa kini.', img: M + 'kopi-pandan-creamy.jpg' },
-        { id: 'kopi-caramel-creamy', c: 'susu', n: 'Kopi Caramel Creamy', p: 13000, d: 'Kalau rasa bisa dipeluk, ini salah satunya.', img: M + 'kopi-caramel-creamy.jpg', top: 4 },
-        { id: 'kopi-hitam-arabika', c: 'hitam', n: 'Kopi Hitam Arabika', p: 8000, d: 'Kalau rasa bisa jadi karakter, ini kopi yang punya prinsip.', img: M + 'kopi-hitam-arabika.jpg' },
-        { id: 'citrus-cold-brew', c: 'hitam', n: 'Citrus Cold Brew', p: 10000, d: 'Sekali teguk, langsung dapet semangat baru.', img: M + 'citrus-cold-brew.jpg' },
-        { id: 'matcha-creamy-latte', c: 'matcha', n: 'Matcha Creamy Latte', p: 13000, d: 'Rasa creamy dan umami, terasa lembut dan menenangkan.', img: M + 'matcha-creamy-latte.jpg', top: 3 },
-        { id: 'matcha-oat-pistachio', c: 'matcha', n: 'Matcha Oat Pistachio', p: 13000, d: 'Umami yang calming, berpadu gurih pistachio dalam creamy oat.', img: M + 'matcha-oat-pistachio.jpg' },
-        { id: 'matcha-strawberry', c: 'matcha', n: 'Matcha Strawberry', p: 25000, d: 'Matcha, susu, dan stroberi dalam tiga lapis.', img: A + 'matcha-strawberry.jpg' },
-        { id: 'choco-milky', c: 'non', n: 'Choco Milky', p: 20000, d: 'Cokelat pekat, susu dingin.', img: A + 'choco-milky.jpg' },
-        { id: 'oolong-milk-tea', c: 'non', n: 'Oolong Milk Tea', p: 20000, d: 'Teh oolong wangi dengan susu.', img: A + 'oolong-milk-tea.jpg' }
+        { id: 'butterscotch-latte', c: 'sig', n: 'Butterscotch Latte', p: 25000, d: 'Espresso, susu, dan saus butterscotch yang legit.', bg: G.butter },
+        { id: 'pistachio-oat-latte', c: 'sig', n: 'Pistachio Oat Latte', p: 25000, d: 'Gurih pistachio dalam oat milk yang lembut.', bg: G.pista },
+        { id: 'roasted-almond-latte', c: 'sig', n: 'Roasted Almond Latte', p: 25000, d: 'Wangi almond panggang, creamy sampai habis.', bg: G.almond },
+        { id: 'triple-peach-americano', c: 'sig', n: 'Triple Peach Americano', p: 25000, d: 'Americano segar dengan tiga lapis rasa peach.', bg: G.peach },
+        { id: 'kopi-susu-creamy', c: 'susu', n: 'Kopi Susu Creamy', p: 20000, d: 'Simpel. Creamy. Ngena.', top: 2 },
+        { id: 'kopi-aren-premium', c: 'susu', n: 'Kopi Aren Premium', p: 20000, d: 'Kalem di awal, nendang di akhir.', top: 1 },
+        { id: 'kopi-aren-oatside', c: 'susu', n: 'Kopi Aren Oatside', p: 25000, d: 'Kopi aren dengan oat milk, lebih ringan di perut.' },
+        { id: 'citrus-americano', c: 'hitam', n: 'Citrus Americano', p: 20000, d: 'Sekali teguk, langsung dapet semangat baru.', top: 4 },
+        { id: 'americano-robusta', c: 'hitam', n: 'Americano Robusta', p: 20000, d: 'Hitam, tegas, tanpa basa-basi.' },
+        { id: 'matcha-creamy-latte', c: 'matcha', n: 'Matcha Creamy Latte', p: 20000, d: 'Rasa creamy dan umami, terasa lembut dan menenangkan.', top: 3 },
+        { id: 'matcha-rich-pistachio', c: 'matcha', n: 'Matcha Rich Pistachio', p: 25000, d: 'Umami matcha berpadu gurih pistachio.' },
+        { id: 'matcha-strawberry', c: 'matcha', n: 'Matcha Strawberry', p: 25000, d: 'Matcha, susu, dan stroberi dalam tiga lapis.' },
+        { id: 'choco-milky', c: 'non', n: 'Choco Milky', p: 20000, d: 'Cokelat pekat, susu dingin.' },
+        { id: 'oolong-milk-tea', c: 'non', n: 'Oolong Milk Tea', p: 20000, d: 'Teh oolong wangi dengan susu.' }
     ];
+    P.forEach(function (p) { p.img = A + 'cup-' + p.id + '.webp'; });
+    function bg(p) { return p.bg ? ' style="background:' + p.bg + '"' : ''; }
     var ADD = [
-        { id: 'foam', n: 'Cheese Cream Foam', p: 5000, img: A + 'addon-cheese.jpg' },
-        { id: 'shot', n: 'Extra Shot Espresso', p: 5000, img: A + 'addon-espresso.jpg' }
+        { id: 'foam', n: 'Cheese Cream Foam', p: 5000, img: A + 'cup-addon-cheese.webp' },
+        { id: 'shot', n: 'Extra Shot Espresso', p: 5000, img: A + 'cup-addon-espresso.webp' }
     ];
     var LOCS = [
         { id: 'racing', t: 'titik', n: 'Titik Racing Center', a: 'Jl. Racing Center, Makassar', km: '350 m', eta: '5 mnt', open: true, x: 205, y: 78 },
@@ -93,15 +94,15 @@
     var STAMP_GOAL = 10, ONGKIR = 5000;
 
     // ---------- state ----------
-    var KEY = 'kopigo_app_v1';
+    var KEY = 'kopigo_app_v2';
     var S = { cart: [], loc: 'racing', mode: 'ambil', user: null, stamps: 4, pay: 'qris', voucher: null, orders: [], fav: {} };
     try { var sv = JSON.parse(localStorage.getItem(KEY) || 'null'); if (sv) for (var k in sv) S[k] = sv[k]; } catch (e) { /* abaikan */ }
     function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* abaikan */ } }
 
     if (!S.orders.length) {
         S.orders = [
-            { no: 'KG-2811', code: 'A17', when: '28 Nov, 16.20', items: [{ id: 'kopi-aren-premium', q: 2 }, { id: 'matcha-creamy-latte', q: 1 }], total: 37000, loc: 'Titik Racing Center', st: 'Selesai' },
-            { no: 'KG-2503', code: 'B04', when: '25 Nov, 09.05', items: [{ id: 'kopi-susu-creamy', q: 1 }], total: 10000, loc: 'Gerobak 02 · Pengayoman', st: 'Selesai' }
+            { no: 'KG-2811', code: 'A17', when: '28 Nov, 16.20', items: [{ id: 'kopi-aren-premium', q: 2 }, { id: 'matcha-creamy-latte', q: 1 }], total: 60000, loc: 'Titik Racing Center', st: 'Selesai' },
+            { no: 'KG-2503', code: 'B04', when: '25 Nov, 09.05', items: [{ id: 'kopi-susu-creamy', q: 1 }], total: 20000, loc: 'Gerobak 02 · Pengayoman', st: 'Selesai' }
         ];
     }
 
@@ -121,12 +122,12 @@
 
     // ---------- komponen ----------
     function tile(p, rank) {
-        return '<button class="tile" data-go="p/' + p.id + '"><div class="ph"><img src="' + p.img + '" alt="" loading="lazy">' +
+        return '<button class="tile" data-go="p/' + p.id + '"><div class="ph"' + bg(p) + '><img src="' + p.img + '" alt="" loading="lazy">' +
             (rank ? '<span class="pill rank">#' + rank + ' Terlaris</span>' : '') + '</div><div class="bd"><div class="nm">' + p.n + '</div>' +
             '<div class="ft"><span class="pr num">' + rp(p.p) + '</span><span class="add" data-quick="' + p.id + '">' + ic('plus') + '</span></div></div></button>';
     }
     function item(p) {
-        return '<button class="card item" data-go="p/' + p.id + '"><div class="ph"><img src="' + p.img + '" alt="" loading="lazy"></div><div class="bd">' +
+        return '<button class="card item" data-go="p/' + p.id + '"><div class="ph"' + bg(p) + '><img src="' + p.img + '" alt="" loading="lazy"></div><div class="bd">' +
             '<div class="nm">' + p.n + '</div><div class="ds">' + p.d + '</div><div class="ft"><span class="pr num">' + rp(p.p) + '</span>' +
             '<span class="btn-add" data-quick="' + p.id + '">' + ic('plus') + 'Tambah</span></div></div></button>';
     }
@@ -170,7 +171,7 @@
     screens.splash = function () {
         return { tab: false, html: '<div class="splash"><div class="top"><img src="' + A + 'logo-white.png" alt="KOPIGO">' +
             '<div class="display">Spesialis<br>Es Kopi</div><p>Pesan dari sini, lalu ambil di gerobak atau outlet terdekat. Grab and go.</p></div>' +
-            '<div class="cups"><img src="' + M + 'kopi-aren-premium.jpg" alt=""><img src="' + M + 'matcha-creamy-latte.jpg" alt=""><img src="' + M + 'citrus-cold-brew.jpg" alt=""></div>' +
+            '<div class="cups"><img src="' + A + 'cup-kopi-aren-premium.webp" alt=""><img src="' + A + 'cup-matcha-strawberry.webp" alt=""><img src="' + A + 'cup-triple-peach-americano.webp" alt=""></div>' +
             '<div class="cta"><button class="btn block" data-go="login">' + ic('phone') + 'Masuk dengan nomor WhatsApp</button>' +
             '<button class="btn ghost block" data-go="home">Lihat menu dulu</button>' +
             '<p class="sub center">Menyusuri Rasa Lalu · Since 2024</p></div></div>' };
@@ -200,14 +201,14 @@
         h += '<div class="quick"><button data-go="menu"><span class="q">' + ic('cup') + '</span>Menu</button><button data-go="promo"><span class="q">' + ic('ticket') + '<i>2</i></span>Voucher</button>' +
             '<button data-go="stamp"><span class="q">' + ic('gift') + '</span>Stamp</button><button data-go="gerobak"><span class="q">' + ic('bike') + '</span>Gerobak</button></div>';
         h += '<div class="sec"><div class="hs">' +
-            '<button class="promo" data-go="menu"><small>Tiap hari</small><div class="display">Mulai<br>8 ribu</div><p>Es kopi asli, harga jalanan.</p><img class="cup" src="' + M + 'kopi-hitam-arabika.jpg" alt=""></button>' +
-            '<button class="promo yellow" data-go="stamp"><small>Member KOPIGO</small><div class="display">10 stamp<br>gratis 1</div><p>Tunjukkan QR-mu tiap beli.</p><img class="cup" src="' + M + 'kopi-susu-creamy.jpg" alt=""></button>' +
-            '<button class="promo cream" data-act="katering"><small>Big order</small><div class="display">Katering<br>kantor</div><p>Mulai 20 gelas, diantar.</p><img class="cup" src="' + M + 'kopi-sahabat.jpg" alt=""></button>' +
+            '<button class="promo" data-go="menu"><small>Baru</small><div class="display">Signature<br>4 rasa</div><p>Butterscotch, pistachio, almond, peach.</p><img class="cup" src="' + A + 'cup-butterscotch-latte.webp" alt=""></button>' +
+            '<button class="promo yellow" data-go="stamp"><small>Member KOPIGO</small><div class="display">10 stamp<br>gratis 1</div><p>Tunjukkan QR-mu tiap beli.</p><img class="cup" src="' + A + 'cup-kopi-susu-creamy.webp" alt=""></button>' +
+            '<button class="promo cream" data-act="katering"><small>Big order</small><div class="display">Katering<br>kantor</div><p>Mulai 20 gelas, diantar.</p><img class="cup" src="' + A + 'cup-kopi-aren-premium.webp" alt=""><img class="cup c2" src="' + A + 'cup-matcha-creamy-latte.webp" alt=""></button>' +
             '</div><div class="dots"><i class="on"></i><i></i><i></i></div></div>';
         h += '<div class="sec"><div class="cats">' + CATS.map(function (c) { return '<button data-go="menu/' + c.id + '"><img src="' + c.img + '" alt="">' + c.name + '</button>'; }).join('') + '</div></div>';
         h += '<div class="sec"><div class="sec-h"><h2 class="h2">Paling sering dipesan</h2><a href="#menu">Lihat semua</a></div><div class="hs">' + top.map(function (p) { return tile(p, p.top); }).join('') + '</div></div>';
         h += '<div class="sec"><div class="sec-h"><h2 class="h2">Menu Signature</h2><span class="pill">Baru</span></div><div class="hs">' +
-            P.filter(function (p) { return p.c === 'sig'; }).map(function (p) { return '<button class="sig" data-go="p/' + p.id + '"><img src="' + p.img + '" alt="' + p.n + '"><span class="add" data-quick="' + p.id + '">' + ic('plus') + '</span></button>'; }).join('') + '</div></div>';
+            P.filter(function (p) { return p.c === 'sig'; }).map(function (p) { return '<button class="sig" data-go="p/' + p.id + '"' + bg(p) + '><span class="cap display">' + p.n.replace(/ (?=\S+$)/, '<br>') + '</span><img src="' + p.img + '" alt=""><span class="price-ball y sm">' + p.p / 1000 + '<small>RIBU</small></span><span class="add" data-quick="' + p.id + '">' + ic('plus') + '</span></button>'; }).join('') + '</div></div>';
         var last = S.orders[0];
         if (last) h += '<div class="sec"><div class="sec-h"><h2 class="h2">Pesan lagi</h2><a href="#aktivitas">Riwayat</a></div>' + orderCard(last, true) + '</div>';
         h += '<div class="sec"><div class="sec-h"><h2 class="h2">KOPIGO di sekitarmu</h2><a href="#gerobak">Buka peta</a></div><div class="card mapcard"><div class="map" data-go="gerobak">' + mapSvg() + '</div>' +
@@ -234,7 +235,7 @@
         if (!draft || draft.id !== id) draft = { id: id, ice: 0, sugar: 0, addons: [], qty: 1 };
         var price = linePrice(draft) * draft.qty, sig = p.c === 'sig';
         function ch(arr, key, icon) { return '<div class="choices">' + arr.map(function (t, i) { return '<button class="choice' + (draft[key] === i ? ' on' : '') + '" data-set="' + key + ':' + i + '">' + ic(icon) + t + '</button>'; }).join('') + '</div>'; }
-        var h = '<div class="pd-photo"><img src="' + p.img + '" alt="' + p.n + '"><button class="icon-btn light back" data-back>' + ic('back') + '</button><button class="icon-btn light fav" data-act="fav" style="' + (S.fav[id] ? 'color:var(--red)' : '') + '">' + ic('heart') + '</button></div>' +
+        var h = '<div class="pd-photo"' + bg(p) + '><img src="' + p.img + '" alt="' + p.n + '"><button class="icon-btn light back" data-back>' + ic('back') + '</button><button class="icon-btn light fav" data-act="fav" style="' + (S.fav[id] ? 'color:var(--red)' : '') + '">' + ic('heart') + '</button></div>' +
             '<div class="pd-body"><div class="pd-head"><div class="grow"><span class="pill ' + (sig ? '' : 'soft') + '">' + CATS.filter(function (c) { return c.id === p.c; })[0].name + '</span><h1 class="h1" style="margin-top:8px">' + p.n + '</h1><p class="sub" style="margin-top:4px;font-size:14px">' + p.d + '</p></div>' +
             '<div class="price-ball' + (sig ? ' y' : '') + '">' + p.p / 1000 + '<small>RIBU</small></div></div>' +
             '<div class="facts"><span class="fact">' + ic('ice', 'sm') + 'Disajikan dingin</span><span class="fact">' + ic('cup', 'sm') + 'Cup 12 oz</span><span class="fact">' + ic('shield', 'sm') + 'Halal</span></div>' +
