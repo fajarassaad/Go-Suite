@@ -448,4 +448,4 @@ button[disabled], .btn[disabled] { opacity: .5; pointer-events: none; }
 .bar .chip { height: 36px; }
 .mapcard .row + .row { border-top: 1px solid var(--line); }
 a.btn { text-decoration: none; box-sizing: border-box; }
-.pad > a.btn.block, .pad > button.btn.block { min-width: 0; }
+.btn.block { margin: 0; padding: 0 16px; }
