@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.kopigo.id/sitemap.xml
+Sitemap: https://link.kopigo.id/sitemap.xml
