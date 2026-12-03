@@ -1,5 +1,7 @@
 # Go Suite — Landing Page Site
 
+> Repo ini hanya kumpulan landing page. Web customer (pemesanan) dan back office ada di repo `kopigo-suite` (`public/pesan/`).
+
 ## Repository
 - **Remote**: https://github.com/fajarassaad/Go-Suite.git
 - **Branch**: main
@@ -15,7 +17,6 @@
 ```
 index.html          → Linktree KOPIGO (homepage www.kopigo.id, CSS inline sendiri)
 suite.html          → Homepage Go Suite (landing page utama produk)
-app.html            → Web customer KOPIGO (pesan, lacak, stamp; css/app.css + js/app.js + js/app-config.js). Semua data (cabang, lokasi, menu, harga, gambar, stamp) diambil dari back office KOPIGO Suite lewat API `customer-api`; JANGAN menulis nama menu/harga/gambar di kode. Naikkan `?v=` di app.html tiap mengubah file-file itu.
 pesan.html          → Halaman pesan KOPIGO (menu, keranjang, checkout ke WhatsApp; pakai css/pesan.css + js/pesan.js, bukan style.css)
 pesan-terkirim.html → Ringkasan setelah pesanan dikirim ke WhatsApp (js/pesan-terkirim.js); kunjungannya = jumlah pesanan terkirim
 titik.html          → Halaman Titik Jualan KOPIGO (rekrutmen mitra lokasi; css/pesan.css + css/titik.css + js/titik.js; kalkulator komisi per cup dan form pengajuan ke WhatsApp)
